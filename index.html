@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience the taste of authentic Maharashtra at Hotel Naivedyam. Indulge in our premium Unlimited Pure Veg Thali, made with love, tradition, and fresh daily ingredients.">
+    <meta name="keywords" content="Hotel Naivedyam, Pure Veg Unlimited Thali, Maharashtrian Thali, Nashik Restaurant, Pure Veg Dining, Puran Poli, Indian Heritage Food">
+    <meta name="author" content="Hotel Naivedyam">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hotelnaivedyam.com/">
+    <meta property="og:title" content="Hotel Naivedyam | Pure Veg Unlimited Thali">
+    <meta property="og:description" content="Indulge in a premium handcrafted Maharashtrian Thali experience inspired by temple architecture, brass utensils, and royal heritage.">
+    <meta property="og:image" content="assets/images/hero_thali.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://hotelnaivedyam.com/">
+    <meta property="twitter:title" content="Hotel Naivedyam | Pure Veg Unlimited Thali">
+    <meta property="twitter:description" content="Indulge in a premium handcrafted Maharashtrian Thali experience inspired by temple architecture, brass utensils, and royal heritage.">
+    <meta property="twitter:image" content="assets/images/hero_thali.png">
+
+    <title>Hotel Naivedyam | Pure Veg Unlimited Thali</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Restaurant Schema JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Hotel Naivedyam",
+      "image": "assets/images/hero_thali.png",
+      "url": "https://hotelnaivedyam.com",
+      "telephone": "+919112849990",
+      "menu": "https://hotelnaivedyam.com/#our-thali",
+      "servesCuisine": ["Maharashtrian", "Pure Vegetarian", "Indian Thali"],
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trimbak Road, near CBS",
+        "addressLocality": "Nashik",
+        "addressRegion": "MH",
+        "postalCode": "422001",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 20.0007,
+        "longitude": 73.7863
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "11:30",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "19:00",
+          "closes": "23:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/hotel_naivedyam_thali/",
+        "https://wa.me/919112849990"
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Premium Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <!-- Brass Mandala SVG Animation -->
+            <svg class="mandala-loader" viewBox="0 0 100 100" width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#C9A227" stroke-width="1.5" fill="none" stroke-dasharray="10 5" />
+                <circle cx="50" cy="50" r="35" stroke="#7B2D26" stroke-width="2" fill="none" />
+                <path d="M 50 15 L 50 85 M 15 50 L 85 50 M 25 25 L 75 75 M 25 75 L 75 25" stroke="#C9A227" stroke-width="1" />
+                <polygon points="50,30 55,45 70,50 55,55 50,70 45,55 30,50 45,45" fill="#D99A00" />
+            </svg>
+            <h1 class="loader-title">Hotel Naivedyam</h1>
+            <p class="loader-sub">Athithi Devo Bhava</p>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header id="main-nav">
+        <div class="nav-container">
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-links left-links">
+                <a href="#about" class="nav-link-item">About</a>
+                <a href="#our-thali" class="nav-link-item">Our Thali</a>
+                <a href="#specialities" class="nav-link-item">Specialities</a>
+            </nav>
+            
+            <div class="logo-wrapper">
+                <a href="#" class="logo-link">
+                    <svg class="logo-icon" viewBox="0 0 100 100" width="40" height="40">
+                        <path d="M50 15 C30 35 30 55 50 85 C70 55 70 35 50 15 Z" fill="none" stroke="#7B2D26" stroke-width="3"/>
+                        <circle cx="50" cy="45" r="12" fill="#D99A00"/>
+                        <circle cx="50" cy="45" r="6" fill="#FFFDF8"/>
+                    </svg>
+                    <span class="logo-text">NAIVEDYAM</span>
+                </a>
+            </div>
+
+            <nav class="nav-links right-links">
+                <a href="#gallery" class="nav-link-item">Gallery</a>
+                <a href="#reviews" class="nav-link-item">Reviews</a>
+                <a href="#location" class="nav-link-item">Location</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="https://wa.me/919112849990?text=Hello%20Hotel%20Naivedyam,%20I%20would%20like%20to%20reserve%20a%20table." class="btn btn-reserve magnetic">Reserve Table</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#our-thali" class="mobile-link">Our Thali</a>
+        <a href="#specialities" class="mobile-link">Specialities</a>
+        <a href="#gallery" class="mobile-link">Gallery</a>
+        <a href="#reviews" class="mobile-link">Reviews</a>
+        <a href="#location" class="mobile-link">Location</a>
+        <a href="https://wa.me/919112849990?text=Hello%20Hotel%20Naivedyam,%20I%20would%20like%20to%20reserve%20a%20table." class="btn btn-reserve-mobile">Reserve Table</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <canvas id="spice-particles"></canvas>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-tag">A Heritage of Indian Hospitality</span>
+                <h1 class="hero-title">Experience the Taste of <br><span class="highlight">Authentic Maharashtra</span></h1>
+                <p class="hero-desc">Unlimited Pure Veg Thali made with love, tradition, and fresh ingredients. Served with royal Maharashtrian hospitality in a bright, luxury setting.</p>
+                <div class="hero-buttons">
+                    <a href="#our-thali" class="btn btn-primary magnetic">View Menu</a>
+                    <a href="#location" class="btn btn-secondary magnetic">Visit Us</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="thali-frame-wrapper">
+                    <div class="brass-ring"></div>
+                    <img src="assets/images/hero_thali.png" alt="Traditional Maharashtrian Thali in Brass plate with banana leaf" class="hero-thali-img">
+                </div>
+                <!-- Decorative floating SVGs -->
+                <div class="floating-illustration float-1">
+                    <svg viewBox="0 0 100 100" width="60" height="60">
+                        <path d="M50 10 C35 30 20 40 20 60 C20 80 35 90 50 90 C65 90 80 80 80 60 C80 40 65 30 50 10 Z" fill="#D99A00" opacity="0.15"/>
+                        <path d="M50 20 C40 35 30 45 30 60 C30 75 40 80 50 80 C60 80 70 75 70 60 C70 45 60 35 50 20 Z" fill="none" stroke="#D99A00" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <div class="floating-illustration float-2">
+                    <svg viewBox="0 0 100 100" width="50" height="50">
+                        <polygon points="50,15 62,38 88,42 68,60 74,85 50,72 26,85 32,60 12,42 38,38" fill="#7B2D26" opacity="0.12"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+        <div class="hero-divider">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,32L120,42.7C240,53,480,75,720,74.7C960,75,1200,53,1320,42.7L1440,32L1440,120L1320,120C1200,120,960,120,720,120C480,120,240,120,120,120L0,120Z" fill="#F8F4EC"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Trust / Stats Section -->
+    <section id="trust" class="reveal-section">
+        <div class="trust-container">
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#C9A227" stroke-width="2">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                </div>
+                <div class="stat-number" data-target="4.8">0</div>
+                <div class="stat-label">★★★★★ Reviews</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#4A7C59" stroke-width="2">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                    </svg>
+                </div>
+                <div class="stat-number" data-suffix="+">15000</div>
+                <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#7B2D26" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M12 6v6l4 2"/>
+                    </svg>
+                </div>
+                <div class="stat-number">Unlimited</div>
+                <div class="stat-label">Thali Refills</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#D99A00" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                </div>
+                <div class="stat-number" data-suffix="%">100</div>
+                <div class="stat-label">Hygiene & Freshness</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="reveal-section">
+        <div class="about-container">
+            <div class="about-visual">
+                <div class="about-img-frame">
+                    <img src="assets/images/about_hospitality.png" alt="Hotel Naivedyam Luxury Dining Interior" class="about-img-main">
+                    <div class="about-img-overlap-wrapper">
+                        <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=600&q=80" alt="Traditional Indian Spices in Brass bowls" class="about-img-sub">
+                    </div>
+                </div>
+            </div>
+            <div class="about-text">
+                <span class="section-tag">Our Legacy</span>
+                <h2 class="section-title">Rooted in Tradition, <br>Crafted for Luxury</h2>
+                <p class="about-lead">At Hotel Naivedyam, cooking is not just preparing food; it is a sacred act of devotion and hospitality passed down through generations.</p>
+                <p class="about-para">Inspired by the grandeur of historic Maharashtrian wadas and the tranquil simplicity of heritage temple architecture, we invite you to dine in an atmosphere bathed in warm sunlight, surrounded by natural wood, marble, and soft linens.</p>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h4>Traditional Recipes</h4>
+                            <p>Handed down by our grandmothers, using carefully measured spice blends ground weekly.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h4>Homestyle Slow Cooking</h4>
+                            <p>Slowly simmered in brass utensils to preserve nutrition and enhance the deep, layered flavor profile.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h4>Farm-Fresh Vegetables</h4>
+                            <p>Directly sourced from local farmers every morning to ensure crispness and authentic taste.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h4>100% Pure Vegetarian</h4>
+                            <p>A sacred dining philosophy. Pure ingredients prepared with ultimate hygienic standards.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Thali Section -->
+    <section id="our-thali" class="reveal-section">
+        <div class="thali-intro">
+            <span class="section-tag">The Masterpiece</span>
+            <h2 class="section-title">The Royal Naivedyam Thali</h2>
+            <p class="section-desc">An interactive journey across the rich flavors of a complete traditional Maharashtrian feast. Hover over the dish names to spotlight them on the thali.</p>
+        </div>
+        <div class="thali-interactive-container">
+            <!-- Left Dishes Checklist -->
+            <div class="dish-selector-list left-list">
+                <div class="dish-selector-item" data-hotspot="hotspot-puran-poli">
+                    <span class="dish-number">01</span>
+                    <div class="dish-details">
+                        <h4>Puran Poli</h4>
+                        <p>Sweet wheat flatbread stuffed with chana dal, jaggery, nutmeg, and cardamom. Topped with hot ghee.</p>
+                    </div>
+                </div>
+                <div class="dish-selector-item" data-hotspot="hotspot-katachi-amti">
+                    <span class="dish-number">02</span>
+                    <div class="dish-details">
+                        <h4>Katachi Amti</h4>
+                        <p>A thin, tangy, and fiery dal made from the sweet stock of boiled chana dal with traditional spices.</p>
+                    </div>
+                </div>
+                <div class="dish-selector-item" data-hotspot="hotspot-bharli-vangi">
+                    <span class="dish-number">03</span>
+                    <div class="dish-details">
+                        <h4>Bharli Vangi</h4>
+                        <p>Baby eggplants stuffed with a spicy mixture of roasted peanuts, coconut, sesame, and Goda masala.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Central Plate Visual -->
+            <div class="thali-interactive-visual">
+                <div class="thali-interactive-frame">
+                    <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=1000&q=80" alt="Royal Maharashtrian Thali close-up" class="interactive-thali-img">
+                    
+                    <!-- Hotspots overlay -->
+                    <div class="hotspot hotspot-puran-poli" id="hotspot-puran-poli" data-name="Puran Poli">
+                        <span class="hotspot-pulse"></span>
+                        <div class="hotspot-tooltip">Puran Poli (With Ghee)</div>
+                    </div>
+                    <div class="hotspot hotspot-katachi-amti" id="hotspot-katachi-amti" data-name="Katachi Amti">
+                        <span class="hotspot-pulse"></span>
+                        <div class="hotspot-tooltip">Katachi Amti</div>
+                    </div>
+                    <div class="hotspot hotspot-bharli-vangi" id="hotspot-bharli-vangi" data-name="Bharli Vangi">
+                        <span class="hotspot-pulse"></span>
+                        <div class="hotspot-tooltip">Bharli Vangi (Stuffed Eggplant)</div>
+                    </div>
+                    <div class="hotspot hotspot-indrayani-rice" id="hotspot-indrayani-rice" data-name="Indrayani Rice">
+                        <span class="hotspot-pulse"></span>
+                        <div class="hotspot-tooltip">Aromatic Indrayani Rice</div>
+                    </div>
+                    <div class="hotspot hotspot-koshimbir" id="hotspot-koshimbir" data-name="Koshimbir">
+                        <span class="hotspot-pulse"></span>
+                        <div class="hotspot-tooltip">Khamang Koshimbir (Salad)</div>
+                    </div>
+                    <div class="hotspot hotspot-shrikhand" id="hotspot-shrikhand" data-name="Shrikhand">
+                        <span class="hotspot-pulse"></span>
+                        <div class="hotspot-tooltip">Saffron Shrikhand</div>
+                    </div>
+                </div>
+                
+                <div class="thali-badges">
+                    <span class="badge badge-gold">Unlimited Refills</span>
+                    <span class="badge badge-maroon">Pure Desi Ghee</span>
+                    <span class="badge badge-green">100% Pure Veg</span>
+                    <span class="badge badge-saffron">Fresh Daily Special</span>
+                </div>
+            </div>
+
+            <!-- Right Dishes Checklist -->
+            <div class="dish-selector-list right-list">
+                <div class="dish-selector-item" data-hotspot="hotspot-indrayani-rice">
+                    <span class="dish-number">04</span>
+                    <div class="dish-details">
+                        <h4>Indrayani Rice</h4>
+                        <p>Sticky, highly aromatic local Maharashtrian rice variety, served hot with Varani (dal) and ghee.</p>
+                    </div>
+                </div>
+                <div class="dish-selector-item" data-hotspot="hotspot-koshimbir">
+                    <span class="dish-number">05</span>
+                    <div class="dish-details">
+                        <h4>Khamang Koshimbir</h4>
+                        <p>A refreshing yogurt-based salad with cucumber, roasted peanut powder, green chilies, and tadka.</p>
+                    </div>
+                </div>
+                <div class="dish-selector-item" data-hotspot="hotspot-shrikhand">
+                    <span class="dish-number">06</span>
+                    <div class="dish-details">
+                        <h4>Kesar Shrikhand</h4>
+                        <p>Traditional strained yogurt dessert sweetened and flavored with premium saffron, cardamom, and pistachios.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Specialities Section (Tabbed Layout) -->
+    <section id="specialities" class="reveal-section">
+        <div class="speciality-intro">
+            <span class="section-tag">A Curated Spread</span>
+            <h2 class="section-title">Feast Across Regions</h2>
+            <p class="section-desc">Our Unlimited Thali is a harmonious symphony of regional culinary arts. Explore the variety included in our daily cycles.</p>
+            
+            <div class="speciality-tabs">
+                <button class="tab-btn active" data-tab="maharashtrian">Maharashtrian</button>
+                <button class="tab-btn" data-tab="gujarati">Gujarati Delights</button>
+                <button class="tab-btn" data-tab="punjabi">Punjabi Delicacies</button>
+            </div>
+        </div>
+
+        <div class="tab-content-container">
+            <!-- Maharashtrian Tab -->
+            <div class="tab-pane active" id="maharashtrian">
+                <div class="speciality-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1601050690597-df056fb4ce78?auto=format&fit=crop&w=600&q=80" alt="Puran Poli with ghee">
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Puran Poli & Ghee</h3>
+                                <span class="badge badge-accent">Daily Special</span>
+                            </div>
+                            <p>Soft, warm, traditional flatbread filled with sweet chana dal, jaggery, cardamom, served with a generous pour of pure melted ghee.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80" alt="Bharli Vangi">
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Bharli Vangi</h3>
+                                <span class="badge badge-accent">Classic</span>
+                            </div>
+                            <p>Baby eggplants cooked in a rich, velvety gravy made from dry roasted peanuts, sesame seeds, coconut, and signature Maharashtrian Goda masala.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80" alt="Pithla Bhakri">
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Pithla Bhakri</h3>
+                                <span class="badge badge-accent">Rustic</span>
+                            </div>
+                            <p>A comforting chickpea flour paste cooked with green chilies, garlic, mustard seeds, and fresh coriander, accompanied by hot hand-pressed Jowar Bhakri.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gujarati Tab -->
+            <div class="tab-pane" id="gujarati">
+                <div class="speciality-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=600&q=80" alt="Gujarati Kadhi">
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Meethi Kadhi</h3>
+                                <span class="badge badge-accent">Sweet & Tangy</span>
+                            </div>
+                            <p>A light, sweet and spicy yogurt-based soup thickened with gram flour and tempered with curry leaves, cloves, and mustard seeds.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1601050690597-df056fb4ce78?auto=format&fit=crop&w=600&q=80" alt="Khaman Dhokla">
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Khaman Dhokla</h3>
+                                <span class="badge badge-accent">Soft & Fluffy</span>
+                            </div>
+                            <p>Freshly steamed savory sponge cakes made from fermented gram flour batter, tempered with mustard seeds, sesame, and fresh coriander.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80" alt="Aloo Rasila">
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Aloo Rasila</h3>
+                                <span class="badge badge-accent">Mild</span>
+                            </div>
+                            <p>Potato cubes cooked in a sweet-and-sour tomato broth with mild spices, jaggery, and lime juice, matching the traditional Gujarati flavor profile.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Punjabi Tab -->
+            <div class="tab-pane" id="punjabi">
+                <div class="speciality-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80" alt="Paneer Butter Masala">
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Paneer Butter Masala</h3>
+                                <span class="badge badge-accent">Rich</span>
+                            </div>
+                            <p>Soft cottage cheese cubes simmered in a premium creamy tomato-butter sauce, finished with crushed kasuri methi and fresh cream.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80" alt="Dal Makhani">
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Shahi Dal Makhani</h3>
+                                <span class="badge badge-accent">Slow Cooked</span>
+                            </div>
+                            <p>Whole black lentils and kidney beans slow-cooked overnight with spices, butter, and cream on charcoal, producing a rich, smoky taste.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80" alt="Butter Naan / Roti">
+                        </div>
+                        <div class="menu-card-body">
+                            <div class="menu-card-header">
+                                <h3>Butter Chapati & Naan</h3>
+                                <span class="badge badge-accent">Hot & Fresh</span>
+                            </div>
+                            <p>Whole wheat chapatis puffed on direct flame, topped with fresh homemade butter, served hot at your table, as many times as you like.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why People Love Us Section -->
+    <section id="why-love-us" class="reveal-section">
+        <div class="why-intro">
+            <span class="section-tag">The Naivedyam Standard</span>
+            <h2 class="section-title">Why Families Love Dining Here</h2>
+            <p class="section-desc">We combine premium modern amenities with centuries-old Indian dining etiquette to create a welcoming sanctuary for food lovers.</p>
+        </div>
+        <div class="why-grid">
+            <div class="why-card">
+                <div class="why-card-icon">
+                    <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#4A7C59" stroke-width="2">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                    </svg>
+                </div>
+                <h3>100% Pure Veg</h3>
+                <p>Strictly vegetarian kitchen with isolated storage, sourcing, and preparation facilities.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-card-icon">
+                    <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#C9A227" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                </div>
+                <h3>Fresh Ingredients</h3>
+                <p>No frozen items, zero artificial food colors, and no MSGs. Handcrafted fresh every single day.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-card-icon">
+                    <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#D99A00" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                </div>
+                <h3>Unlimited Refills</h3>
+                <p>Eat to your heart's content. Our servers will proactively top up your brass bowls with a smile.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-card-icon">
+                    <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#7B2D26" stroke-width="2">
+                        <polygon points="12,2 2,22 22,22"/>
+                        <circle cx="12" cy="13" r="3"/>
+                    </svg>
+                </div>
+                <h3>Traditional Taste</h3>
+                <p>Goda Masala and spice mixes crushed in stone grinders to maintain rich natural essential oils.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-card-icon">
+                    <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#2B2B2B" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                        <polyline points="9 22 9 12 15 12 15 22"/>
+                    </svg>
+                </div>
+                <h3>Family Atmosphere</h3>
+                <p>Spacious seating arrangement with large round marble tables to let families converse comfortably.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-card-icon">
+                    <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#C9A227" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                        <line x1="9" y1="9" x2="15" y2="15"/>
+                        <line x1="15" y1="9" x2="9" y2="15"/>
+                    </svg>
+                </div>
+                <h3>Air Conditioned Luxury</h3>
+                <p>Fully temperature-controlled dining halls to keep you comfortable during warm afternoons.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-card-icon">
+                    <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#7B2D26" stroke-width="2">
+                        <rect x="1" y="3" width="15" height="13" rx="2" ry="2"/>
+                        <polygon points="16 8 20 8 23 11 23 16 16 16"/>
+                        <circle cx="5.5" cy="18.5" r="2.5"/>
+                        <circle cx="18.5" cy="18.5" r="2.5"/>
+                    </svg>
+                </div>
+                <h3>Valet Parking</h3>
+                <p>Hassle-free parking with professional valets to assist you upon arrival.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-card-icon">
+                    <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#4A7C59" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                </div>
+                <h3>Clean Open Kitchen</h3>
+                <p>Water filtration plants, daily steam sanitation, and absolute transparent food prep.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="reveal-section">
+        <div class="gallery-intro">
+            <span class="section-tag">Visual Story</span>
+            <h2 class="section-title">Glimpses of Naivedyam</h2>
+            <p class="section-desc">Take a look inside our culinary space, premium interior layout, and authentic dishes.</p>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="food">The Food</button>
+                <button class="filter-btn" data-filter="ambience">Ambience</button>
+                <button class="filter-btn" data-filter="kitchen">Kitchen & Team</button>
+            </div>
+        </div>
+
+        <div class="gallery-masonry">
+            <div class="gallery-item food" data-src="assets/images/hero_thali.png" data-title="The Royal Thali" data-desc="Our signature Maharashtrian Thali served on fresh banana leaves in pure brass.">
+                <img src="assets/images/hero_thali.png" alt="Royal Maharashtrian Thali" loading="lazy">
+                <div class="gallery-hover-overlay">
+                    <div class="overlay-text">
+                        <h3>The Royal Thali</h3>
+                        <span>Food</span>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-item ambience" data-src="assets/images/about_hospitality.png" data-title="Wada Dining Hall" data-desc="Tranquil wood and marble layout inspired by heritage wada architecture.">
+                <img src="assets/images/about_hospitality.png" alt="Wada Dining Hall" loading="lazy">
+                <div class="gallery-hover-overlay">
+                    <div class="overlay-text">
+                        <h3>Wada Dining Hall</h3>
+                        <span>Ambience</span>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-item food" data-src="https://images.unsplash.com/photo-1601050690597-df056fb4ce78?auto=format&fit=crop&w=800&q=80" data-title="Traditional Flatbreads" data-desc="Puran Poli and Butter Chapatis served piping hot.">
+                <img src="https://images.unsplash.com/photo-1601050690597-df056fb4ce78?auto=format&fit=crop&w=800&q=80" alt="Traditional Flatbreads" loading="lazy">
+                <div class="gallery-hover-overlay">
+                    <div class="overlay-text">
+                        <h3>Traditional Flatbreads</h3>
+                        <span>Food</span>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-item kitchen" data-src="https://images.unsplash.com/photo-1577106263724-2c8e03bfe9cf?auto=format&fit=crop&w=800&q=80" data-title="Hygienic Cooking Area" data-desc="Spotless modern kitchen where tradition meets absolute purity.">
+                <img src="https://images.unsplash.com/photo-1577106263724-2c8e03bfe9cf?auto=format&fit=crop&w=800&q=80" alt="Hygienic Cooking Area" loading="lazy">
+                <div class="gallery-hover-overlay">
+                    <div class="overlay-text">
+                        <h3>Purity in Cooking</h3>
+                        <span>Kitchen</span>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-item ambience" data-src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80" data-title="Warm Sunlight Dining" data-desc="Soft natural sunlight pouring into the premium wooden tables.">
+                <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80" alt="Warm Sunlight Dining" loading="lazy">
+                <div class="gallery-hover-overlay">
+                    <div class="overlay-text">
+                        <h3>Warm Sunlight Dining</h3>
+                        <span>Ambience</span>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-item food" data-src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=800&q=80" data-title="Saffron Sweets" data-desc="Creamy Shrikhand and freshly prepared sweets.">
+                <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=800&q=80" alt="Saffron Sweets" loading="lazy">
+                <div class="gallery-hover-overlay">
+                    <div class="overlay-text">
+                        <h3>Saffron Sweets</h3>
+                        <span>Food</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Lightbox Modal -->
+    <div id="gallery-lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-content-wrapper">
+            <img class="lightbox-img" id="lightbox-img" src="" alt="">
+            <div class="lightbox-caption">
+                <h3 id="lightbox-title">Title</h3>
+                <p id="lightbox-desc">Description</p>
+            </div>
+        </div>
+        <button class="lightbox-arrow lightbox-prev" aria-label="Previous Image">&#10094;</button>
+        <button class="lightbox-arrow lightbox-next" aria-label="Next Image">&#10095;</button>
+    </div>
+
+    <!-- Customer Experience Section (Testimonial Slider) -->
+    <section id="reviews" class="reveal-section">
+        <div class="reviews-intro">
+            <span class="section-tag">Testimonials</span>
+            <h2 class="section-title">Words from Our Patrons</h2>
+            <p class="section-desc">Nothing makes us happier than seeing families leave with content hearts and satisfied appetites.</p>
+        </div>
+
+        <div class="reviews-slider-wrapper">
+            <div class="reviews-slider">
+                <div class="review-card">
+                    <div class="quote-mark">&ldquo;</div>
+                    <div class="rating">★★★★★</div>
+                    <p class="review-text">The Unlimited Thali is spectacular! The Puran Poli was steaming hot and dripping with pure ghee. The Bharli Vangi felt like it was cooked in a traditional village kitchen. Beautiful bright ambience, exceptional service, and perfect family seating. Must visit in Nashik!</p>
+                    <div class="reviewer-meta">
+                        <div class="reviewer-info">
+                            <h4>Amit Deshmukh</h4>
+                            <span>Family Dinner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="quote-mark">&ldquo;</div>
+                    <div class="rating">★★★★★</div>
+                    <p class="review-text">Naivedyam is our go-to restaurant for all celebrations. The hygiene is exemplary and the staff serves you with so much affection. You don't even have to ask, they keep refilling your bowls. The Indrayani rice had such an incredible aroma. Worth every single rupee!</p>
+                    <div class="reviewer-meta">
+                        <div class="reviewer-info">
+                            <h4>Priya Joshi</h4>
+                            <span>Sunday Lunch</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="quote-mark">&ldquo;</div>
+                    <div class="rating">★★★★★</div>
+                    <p class="review-text">Authentic Maharashtrian hospitality at its finest. The brass bowls, banana leaf setup, and beautiful wooden pillars make you feel like you are dining in a royal Peshwa palace. Every single item in the thali was balanced—neither too spicy nor too sweet.</p>
+                    <div class="reviewer-meta">
+                        <div class="reviewer-info">
+                            <h4>Rajesh Kulkarni</h4>
+                            <span>Corporate Event</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slider-dots">
+                <span class="slider-dot active" data-index="0"></span>
+                <span class="slider-dot" data-index="1"></span>
+                <span class="slider-dot" data-index="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Google Map Section -->
+    <section id="location" class="reveal-section">
+        <div class="location-container">
+            <div class="location-info">
+                <span class="section-tag">Find Us</span>
+                <h2 class="section-title">Visit Our Wada</h2>
+                <p class="location-desc">We are located in the heart of Nashik city, easily accessible with ample valet parking space.</p>
+                
+                <div class="contact-details-list">
+                    <div class="contact-detail-item">
+                        <div class="detail-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#7B2D26" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Our Address</h4>
+                            <p>Hotel Naivedyam, Trimbak Road, near CBS, Nashik, Maharashtra 422001</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <div class="detail-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#7B2D26" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Contact Numbers</h4>
+                            <p>+91 91128 49990 &nbsp;|&nbsp; 0253 257 8880</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <div class="detail-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#7B2D26" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Serving Hours</h4>
+                            <p>Lunch: 11:30 AM – 04:00 PM <br>Dinner: 07:00 PM – 11:00 PM (Open All Days)</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="location-buttons">
+                    <a href="https://maps.google.com/?q=Hotel+Naivedyam+Trimbak+Road+Nashik" target="_blank" class="btn btn-primary magnetic">Get Directions</a>
+                    <a href="tel:+919112849990" class="btn btn-secondary magnetic">Call Restaurant</a>
+                </div>
+            </div>
+            
+            <div class="map-wrapper">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3749.19702206676!2d73.78401347610444!3d20.000676422329774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!3f0!3m2!1i1024!2i768!3f0!3m2!1i10211!2i7!5m2!1sen!2sin" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Hotel Naivedyam Location Map">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section id="instagram" class="reveal-section">
+        <div class="insta-intro">
+            <span class="section-tag">Social Feed</span>
+            <h2 class="section-title">Follow Our Culinary Tales</h2>
+            <p class="section-desc">Stay updated with our daily specials, seasonal festivals, and kitchen stories on Instagram.</p>
+        </div>
+        <div class="insta-grid">
+            <a href="https://www.instagram.com/hotel_naivedyam_thali/" target="_blank" class="insta-tile">
+                <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=400&q=80" alt="Instagram Post 1">
+                <div class="insta-overlay">
+                    <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#FFFDF8" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                </div>
+            </a>
+            <a href="https://www.instagram.com/hotel_naivedyam_thali/" target="_blank" class="insta-tile">
+                <img src="assets/images/about_hospitality.png" alt="Instagram Post 2">
+                <div class="insta-overlay">
+                    <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#FFFDF8" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                </div>
+            </a>
+            <a href="https://www.instagram.com/hotel_naivedyam_thali/" target="_blank" class="insta-tile">
+                <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=400&q=80" alt="Instagram Post 3">
+                <div class="insta-overlay">
+                    <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#FFFDF8" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                </div>
+            </a>
+            <a href="https://www.instagram.com/hotel_naivedyam_thali/" target="_blank" class="insta-tile">
+                <img src="https://images.unsplash.com/photo-1601050690597-df056fb4ce78?auto=format&fit=crop&w=400&q=80" alt="Instagram Post 4">
+                <div class="insta-overlay">
+                    <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#FFFDF8" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                </div>
+            </a>
+            <a href="https://www.instagram.com/hotel_naivedyam_thali/" target="_blank" class="insta-tile">
+                <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80" alt="Instagram Post 5">
+                <div class="insta-overlay">
+                    <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#FFFDF8" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                </div>
+            </a>
+        </div>
+        <div class="insta-cta">
+            <a href="https://www.instagram.com/hotel_naivedyam_thali/" target="_blank" class="btn btn-secondary magnetic">Follow on Instagram</a>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+                <svg class="footer-logo" viewBox="0 0 100 100" width="50" height="50">
+                    <path d="M50 15 C30 35 30 55 50 85 C70 55 70 35 50 15 Z" fill="none" stroke="#FFFDF8" stroke-width="3"/>
+                    <circle cx="50" cy="45" r="12" fill="#D99A00"/>
+                    <circle cx="50" cy="45" r="6" fill="#7B2D26"/>
+                </svg>
+                <h3>HOTEL NAIVEDYAM</h3>
+                <p>Purveyors of Traditional Maharashtrian unlimited thalis. Celebrating heritage taste and pure hospitality since generations.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About Legacy</a></li>
+                    <li><a href="#our-thali">Our Thali Items</a></li>
+                    <li><a href="#specialities">Daily Specials</a></li>
+                    <li><a href="#gallery">Photo Gallery</a></li>
+                    <li><a href="#reviews">Customer Reviews</a></li>
+                    <li><a href="#location">Find Our Branch</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-hours">
+                <h4>Opening Hours</h4>
+                <p>Monday – Sunday</p>
+                <p class="hours-slot">Lunch: 11:30 AM – 04:00 PM</p>
+                <p class="hours-slot">Dinner: 07:00 PM – 11:00 PM</p>
+                <p class="special-note">Valet Parking Available</p>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Reservations</h4>
+                <p>Trimbak Road, near CBS, Nashik</p>
+                <p class="footer-phone">+91 91128 49990</p>
+                <p>info@hotelnaivedyam.com</p>
+                <div class="footer-socials">
+                    <a href="https://wa.me/919112849990" aria-label="WhatsApp">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/hotel_naivedyam_thali/" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Hotel Naivedyam. All Rights Reserved. Pure Vegetarian Unlimited Thali. Handcrafted with love.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to Top">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="18 15 12 9 6 15"/>
+        </svg>
+    </button>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919112849990?text=Hello%20Hotel%20Naivedyam,%20I%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20your%20Pure%20Veg%20Unlimited%20Thali." class="floating-whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp">
+        <div class="whatsapp-pulse"></div>
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="#FFFDF8">
+            <path d="M12.012 2C6.485 2 2 6.485 2 12.012c0 1.908.533 3.707 1.459 5.263L2 22l4.908-1.286c1.514.823 3.237 1.3 5.097 1.3 5.527 0 10.006-4.479 10.006-10.012C22.011 6.485 17.538 2 12.012 2zm6.183 14.154c-.26.732-1.493 1.341-2.062 1.402-.562.06-1.272.094-3.176-.7-2.427-1.01-3.99-3.486-4.11-3.649-.12-.163-.984-1.309-.984-2.493 0-1.185.618-1.767.842-2.008.223-.242.49-.3.654-.3.163 0 .326.002.467.008.146.006.34-.025.534.44.195.467.669 1.636.726 1.753.058.118.097.255.02.412-.078.156-.118.254-.236.39-.118.137-.25.305-.357.41-.118.116-.242.242-.104.477.137.236.609.998 1.306 1.614.898.795 1.656 1.042 1.892 1.157.236.115.372.096.51-.059.138-.156.59-.687.75-1.023.16-.336.319-.28.539-.2.22.08 1.4.66 1.639.778.24.118.398.176.457.277.06.1.06.577-.2 1.309z"/>
+        </svg>
+    </a>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
